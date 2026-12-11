@@ -1,7 +1,10 @@
-## Interface: 80300
+## Interface: 16001
 ## Title: Get Link
-## Version: 4
-## Author: https://www.curseforge.com/members/vxjt/projects / Magoo#11812
-## SavedVariables: GLTable, GLOptions
+## Notes: Search the item database and share links in any chat. /gl [text] /glgui
+## Version: 9.0
+## Author: port of GetLink by vxjt / Magoo#11812
+## SavedVariables: GLData
+## Category: Search
+## IconTexture: Interface\Icons\INV_Misc_QuestionMark
 
 GetLink.lua
